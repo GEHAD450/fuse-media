@@ -17,4 +17,3 @@ Short films used by the demo stores of the FUSE theme. Footage from Pexels (free
 | digital/chip.mp4 | https://www.pexels.com/video/35977437/ | tima-miroshnichenko |
 | digital/squad.mp4 | https://www.pexels.com/video/8128426/ | a-darmel |
 | digital/sim.mp4 | https://www.pexels.com/video/7914827/ | rdne |
-| digital/board.mp4 | https://www.pexels.com/video/6754818/ | tima-miroshnichenko |
